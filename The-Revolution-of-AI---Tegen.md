@@ -1,1 +1,0 @@
-This page clarifies the revolution of Artificial intelligence.
