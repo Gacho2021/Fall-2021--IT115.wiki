@@ -1,0 +1,1 @@
+This clarifies about the revolution of AI.
